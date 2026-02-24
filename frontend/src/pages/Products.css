@@ -1,0 +1,8 @@
+.products-page {
+    animation: fadeIn 0.3s ease;
+}
+
+.empty-state {
+    padding: var(--spacing-2xl);
+    text-align: center;
+}
